@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./src/Styles/Css/phone.css" />
+    <link rel="stylesheet" href="./src/Styles/Css/tablet.css" />
+    <link rel="stylesheet" href="./src/Styles/Css/laptop.css" />
+    <link rel="stylesheet" href="./src/Styles/Css/monitor.css" />
+    <link rel="stylesheet" href="./src/Styles/Css/tailwind.css" />
+    <!-- <link rel="stylesheet" href="./src/Styles/Css/swiper.css" /> -->
+
+    <title>Weather</title>
+  </head>
+  <body>
+    <div id="bg" class="bg">
+      <!-- ---- MAIN CONTAINER ----  -->
+      <div class="container !py-3 !px-3">
+        <!-- --- BUTTON CONTAINER --- -->
+        <div class="button-container">
+          <!-- -- WEATHER ICON  --  -->
+
+          <button id="weather-btn" class="buttons">
+            <img src="./public/Media/Icon/weather.png" alt="" />
+            <p class="button-info">Weather</p>
+          </button>
+          <!-- -- SEARCH ICON  --  -->
+
+          <button id="search-btn" class="buttons">
+            <img src="./public/Media/Icon/search.png" alt="" />
+            <p class="button-info">Search</p>
+          </button>
+          <!-- -- LOCATION ICON  --  -->
+
+          <button id="location-btn" class="buttons">
+            <img src="./public/Media/Icon/location.png" alt="" />
+            <p class="button-info">Location</p>
+          </button>
+        </div>
+
+        <!-- --- DETAIL CONTAINER --- -->
+        <div class="detail-container">
+          <!-- --- COUNTRY AND DATE CONTAINER --- -->
+
+          <div class="country-date-container w-full">
+            <p id="country-name" class="detail-info">IRAN</p>
+            <p id="date" class="detail-info">25/4/2025</p>
+          </div>
+
+          <!-- --- DOWN CONTAINER --- -->
+          <div class="down-container w-full h-full">
+            <!-- -- LEFT --  -->
+            <div class="down-left-container">
+              <!-- - LEFT UP -  -->
+              <div class="down-left-up">
+                <!--  LEFT   -->
+
+                <div class="city-degree-container w-full h-full">
+                  <!-- CITY  -->
+
+                  <div class="city-container w-full h-[50%]">
+                    <p id="city-name" class="city-style">anzali</p>
+                    <p id="current-status" class="text-style">sunny</p>
+                  </div>
+                  <!-- DEGREE  -->
+                  <div class="degree-container w-full h-[50%] !pr-5">
+                    <p id="current-degree-status" class="degree-style">
+                      31&#176;
+                    </p>
+                    <p class="text-[18px] text-[rgb(99,116,131)]">
+                      <span id="max-avg-temp" class="text-white">30&#176;</span
+                      ><span id="min-avg-temp">/12&#176;</span>
+                    </p>
+                  </div>
+                </div>
+
+                <!--  RIGHT   -->
+                <div class="icon-container w-[40%] h-full">
+                  <img
+                    id="current-image-status"
+                    class="icon-img"
+                    src="./public/Media/Images/Day/partly-cloudy-day-.png"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <!-- - LEFT DOWN -  -->
+
+              <div class="down-left-down w-full h-[65%]">
+                <!-- HOUR FORECAST CONTAINER -->
+                <div
+                  class="hour-forecast-contaienr !px-3 !pt-[6px] !pb-1 w-full h-[45%]"
+                >
+                  <!-- HOUR FORECAST INFO P  -->
+                  <div class="w-full text-[rgb(184,184,184)] text-[10px]">
+                    TODAYS FORECAST
+                  </div>
+                  <!-- SWIPER FORECAST  -->
+                  <div
+                    class="swiper_1-container !w-full h-full !overflow-hidden"
+                  >
+                    <div class="swiper mySwiper">
+                      <div id="hour-forecast-swiper" class="swiper-wrapper">
+                        <!-- 1 -->
+                        <!-- <div class="swiper-slide">
+                          <div
+                            class="w-[65px] !py-1 h-full w flex flex-col justify-between items-center"
+                          >
+                            <p class="text-[10px] text-white">6:00AM</p>
+                            <img
+                              src="./public/Media/Images/Day/clouds.png"
+                              alt=""
+                              class="w-8"
+                            />
+                            <p class="text-white text-[13px]">20</p>
+                          </div>
+                        </div>
+                         -->
+                      </div>
+                      <div class="swiper-pagination"></div>
+                    </div>
+                  </div>
+                </div>
+                <!-- AIR CONDITION CONTAINER -->
+
+                <div
+                  class="airconditions-container !px-3 !pt-[6px] w-full h-[55%] overflow-hidden"
+                >
+                  <!-- AIR CONDITION INFO P  -->
+                  <div class="w-full text-[rgb(184,184,184)] text-[10px]">
+                    AIR CONDITIONS
+                  </div>
+
+                  <div class="w-full flex flex-col !h-[100%]">
+                    <!-- UP  -->
+                    <div class="w-full flex justify-between h-[50%] bg-blue-00">
+                      <!-- 1 -->
+                      <div class="w-[150px] h-full flex flex-col bg-red-">
+                        <div class="w-full h-[50%] gap-1 items-center flex">
+                          <img
+                            src="./public/Media/Images/Day/wet.png"
+                            alt=""
+                            class="h-8"
+                          />
+                          <p class="text-[13px] text-[#8b8b8b]">WET</p>
+                        </div>
+                        <div
+                          class="w-full h-[50%] flex justify-center items-center"
+                        >
+                          <p
+                            id="wet-current-status"
+                            class="text-[15px] text-white"
+                          >
+                            34
+                          </p>
+                        </div>
+                      </div>
+
+                      <!-- 1 -->
+                      <div class="w-[150px] h-full flex flex-col bg-red-">
+                        <div class="w-full h-[50%] gap-1 items-center flex">
+                          <img
+                            src="./public/Media/Images/Day/wind.png"
+                            alt=""
+                            class="h-8"
+                          />
+                          <p class="text-[13px] text-[#8b8b8b]">WIND</p>
+                        </div>
+                        <div
+                          class="w-full h-[50%] flex justify-center items-center"
+                        >
+                          <p
+                            id="wind-current-status"
+                            class="text-[15px] text-white"
+                          >
+                            0.8KM/H
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                    <!-- DOWN  -->
+                    <div class="w-full flex justify-between h-[50%]">
+                      <div class="w-[150px] h-full flex flex-col">
+                        <div class="w-full h-[50%] gap-1 items-center flex">
+                          <img
+                            id="sun-image-status"
+                            src="./public/Media/Images/Day/sunrise.png"
+                            alt=""
+                            class="h-8"
+                          />
+                          <p
+                            id="sun-info-current-status"
+                            class="text-[13px] text-[#8b8b8b]"
+                          >
+                            SUNRISE
+                          </p>
+                        </div>
+                        <div
+                          class="w-full h-[50%] flex justify-center items-center"
+                        >
+                          <p
+                            id="sun-current-status"
+                            class="text-[15px] text-white"
+                          >
+                            5:00AM
+                          </p>
+                        </div>
+                      </div>
+                      <div class="w-[150px] h-full flex flex-col">
+                        <div class="w-full h-[50%] gap-1 items-center flex">
+                          <img
+                            src="./public/Media/Images/Day/sunny.png"
+                            alt=""
+                            class="h-8"
+                          />
+                          <p class="text-[13px] text-[#8b8b8b]">UV</p>
+                        </div>
+                        <div
+                          class="w-full h-[50%] flex justify-center items-center"
+                        >
+                          <p
+                            id="uv-current-status"
+                            class="text-[15px] text-white"
+                          >
+                            5.7
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- -- RIGHT --  -->
+            <div class="down-right-container !overflow-hidden !px-3 !py-[6px]">
+              <!-- 7 DAYS FORECAST INFO  -->
+              <div class="w-full text-[rgb(184,184,184)] text-[10px]">
+                7-DAY FORECAST
+              </div>
+              <!-- 7 DAYS FORECAST CONTAINER  -->
+              <div class="swiper_2-container w-full h-full">
+                <!-- SWIPER CONTAINER -->
+                <div class="swiper !w-full !h-full mySwiper_2">
+                  <div id="days-forecast-swiper" class="swiper-wrapper">
+                    <!-- SWIPER SLIDES  -->
+
+                    <!-- <div class="swiper-slide">
+                      <div
+                        class="w-[25%] h-full flex flex-col items-center justify-center text-[rgb(99,116,131)] text-[11px]"
+                      >
+                        TODAY
+                      </div>
+                      <div
+                        class="w-[55%] h-full flex items-center justify-center gap-2"
+                      >
+                        <div class="">
+                          <img
+                            src="./public/Media/Images/Day/icons8-clouds-100.png"
+                            class="w-7"
+                            alt=""
+                          />
+                        </div>
+                        <div class="text-white text-[12px]">sunny</div>
+                      </div>
+                      <div
+                        class="w-[20%] h-full flex items-center justify-center text-[rgb(99,116,131)]"
+                      >
+                        <span class="text-white">30</span>/10
+                      </div>
+                    </div> -->
+                  </div>
+                  <div class="swiper-pagination"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+<div id="search-container" class="bg-search-container   overflow-auto  justify-center items-start flex w-full  fixed  top-0 bg-[#2b2b2bb0] backdrop-blur-[6px]   ">
+
+   <div
+        
+        class="search-container  flex flex-col justify-between bg-[#0e1624f3] !py-3"
+      >
+        <div id="close-search-btn" class="w-full h-[10%] flex justify-end">
+          <button class="  ursor-pointer  !pr-3 cursor-pointer "><img src="/public/Media/Icon/close.png" class="w-8" alt=""></button>
+        </div>
+        <div class="w-full h-[80%] flex flex-col items-center justify-between">
+          <div class="w-full text-3xl flex justify-center text-white">Please Search City</div>
+          <input
+          placeholder="Search..."
+            id="search-input"
+            type="text"
+            class="w-[50%] outline-none h-[60px] rounded-2xl border-[1px] text-2xl !p-3 bg-[#c5c5c5] border-[#141838]"
+          />
+          <button id="submit-search-button" class="!p-2  w-[100px] rounded-xl text-white bg-[#0059ff]">Submit</button>
+        </div>
+      </div>
+
+</div>
+   
+
+      <div class="design ">Create By Amirhossein Fakhari</div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+     <script src="./src/Scripts/Js/height.js"></script>
+    <script type="module" src="./src/Scripts/Js/main.js"></script>
+    <script type="module" src="./src/Scripts/Js/swiper.js"></script>
+  </body>
+</html>
